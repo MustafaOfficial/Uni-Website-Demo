@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        .main-container {
+            height: 100vh;
+            width: 100%;
+            background: yellow;
+            position: relative;
+        }
+
+        .main-container button {
+            z-index: 10;
+        }
+
+        .sidebar {
+            height: 100vh;
+            width: 300px;
+            background: red;
+            padding: 30px;
+            position: absolute;
+            left: -300px;
+            top: 0;
+            transition-property: left;
+            transition-duration: 0.3s;
+            transition-timing-function: linear;
+            z-index: 1;
+
+
+        }
+
+        ul {
+            /* display: flex; */
+            flex-direction: column;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+        }
+
+        ul li {
+            display: block;
+            margin-bottom: 20px;
+            height: 5ex;
+        }
+
+        ul button {
+            width: 70%;
+        }
+
+        ul li:hover {
+            text-decoration: double;
+            background-color: rgb(233, 218, 9);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-container">
+        <button onclick="showSideBar()">Menu</button>
+        <div class="sidebar">
+
+            <ul>
+                <li>Home</li>
+                <li>Careers</li>
+                <li>Courses</li>
+                <li>Contact</li>
+                <button onclick="closeSideBar()">Close</button>
+            </ul>
+        </div>
+    </div>
+</body>
+<script>
+
+    const sidebar = document.querySelector(".sidebar");
+    function showSideBar() {
+        sidebar.style.left = "0"
+
+    }
+
+    function closeSideBar() {
+        sidebar.style.left = "-300px"
+    }
+</script>
+
+</html>

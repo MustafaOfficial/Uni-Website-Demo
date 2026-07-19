@@ -23,6 +23,8 @@ image {
 }
 
 nav {
+  /* position: fixed; */
+  top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -137,4 +139,50 @@ nav .menu-icon {
     display: block;
     font-size: 1.5rem;
   }
+
+  .courses-row {
+    flex-direction: column;
+  }
+}
+
+/* Courses Section */
+.courses {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+p {
+  color: rgb(135, 135, 135);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 22px;
+  padding: 10px;
+}
+
+.courses-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.courses-colm {
+  flex-basis: 31%;
+  background-color: #fff3f3;
+  border-radius: 10px;
+  margin-bottom: 5%;
+  padding: 20px 12px;
+}
+h3 {
+  /* text-align: center; */
+  /* font-weight: 600; */
+  margin: 10px 0;
+}
+.courses-colm:hover {
+  box-shadow: 5px 5px 5px 0px rgba(0, 0, 0, 0.2);
 }
