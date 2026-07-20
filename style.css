@@ -199,12 +199,13 @@ h3 {
 }
 .campus-row {
   display: flex;
-  gap: 10px;
+  gap: 30px;
+  width: 100%;
 }
 .campus-col {
   flex-basis: 32%;
   border-radius: 10px;
-  margin-bottom: 30px;
+  /* margin-bottom: 30px; */
   position: relative;
   overflow: hidden;
   /* height: 300px; */
@@ -256,6 +257,10 @@ h3 {
    rules above so it wins the cascade at ≤700px. Shows a static bottom
    bar with the campus name instead of the hover-triggered overlay. */
 @media (max-width: 700px) {
+  .campus-col img {
+    height: 300px;
+    object-fit: cover;
+  }
   .layer {
     background: rgba(0, 0, 0, 0.6);
     height: auto;
