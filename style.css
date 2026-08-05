@@ -157,6 +157,11 @@ nav .menu-icon {
   padding-top: 100px;
 }
 
+.courses-row {
+  display: flex;
+  justify-content: space-between;
+}
+
 h1 {
   font-size: 36px;
   font-weight: 600;
@@ -168,11 +173,6 @@ p {
   font-weight: 300;
   line-height: 22px;
   padding: 10px;
-}
-
-.courses-row {
-  display: flex;
-  justify-content: space-between;
 }
 
 .courses-colm {
@@ -207,7 +207,7 @@ h3 {
   border-radius: 10px;
   /* margin-bottom: 30px; */
   position: relative;
-  overflow: hidden;
+  /* overflow: hidden; */
   /* height: 300px; */
   /* background-size: contain; */
 }
@@ -260,7 +260,9 @@ h3 {
   .campus-col img {
     height: 300px;
     object-fit: cover;
+    object-position: center;
   }
+
   .layer {
     background: rgba(0, 0, 0, 0.6);
     height: auto;
@@ -285,5 +287,37 @@ h3 {
   .layer:hover h3 {
     bottom: auto;
     opacity: 1;
+  }
+}
+
+/* Facilities Section */
+.facilities {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.facilities-row {
+  display: flex;
+  gap: 20px;
+}
+
+.facilities-col {
+  flex-basis: 31%;
+}
+
+.facilities-col img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.facilities-col p {
+  padding: 0px;
+}
+@media (max-width: 700px) {
+  .facilities-row {
+    flex-direction: column;
   }
 }
